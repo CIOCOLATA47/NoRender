@@ -2,7 +2,6 @@ package me.cioco.norender.util;
 
 import net.minecraft.client.Minecraft;
 
-
 public final class NoRenderUtil {
 
     private NoRenderUtil() {}
@@ -17,7 +16,7 @@ public final class NoRenderUtil {
     public static boolean isGameReady() {
         return ready;
     }
-	
+
     public static boolean shouldCancel() {
         return !ready;
     }

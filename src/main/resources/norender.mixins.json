@@ -16,7 +16,6 @@
     "MixinLevelExtractor",
     "MixinLevelRenderer",
     "MixinLevelRendererMisc",
-    "MixinLevelRendererReadyGuard",
     "MixinLightmapRenderStateExtractor",
     "MixinMobEffectFogEnvironment",
     "MixinNausea",
